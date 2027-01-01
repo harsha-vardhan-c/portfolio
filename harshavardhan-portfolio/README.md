@@ -7,6 +7,6 @@ A static, responsive six-section portfolio. Open index.html directly in a browse
 - script.js: scroll reveals, navigation, project filters, portrait parallax and replay
 - assets/portrait.webp: optimized copy of the supplied portrait
 
-Projects are limited to the four explicitly selected and confirmed against their repository READMEs. Graphic illustrations are not actual product screenshots. Live links are documented in GitHub but their current health was not checked. NEXA is a local project. A current AI/ML resume was not provided: the resume action currently sends an email request. Replace that link with the final PDF when available. Besant training and internship dates are omitted pending clarification.
+AgentGuard AI and PaperPilot are featured first, with three earlier projects retained. Illustrations are conceptual graphics, not product screenshots. Live demo links are documented in the project repositories; availability may vary. NEXA is a local project. The resume download uses `assets/resume.pdf`, updated with the latest GenAI resume. Skills and BDreamz dates (June–December 2026) match that resume.
 
 Reduced-motion preferences are respected. Public phone number omitted by request. All contact links use the confirmed address and profiles.
